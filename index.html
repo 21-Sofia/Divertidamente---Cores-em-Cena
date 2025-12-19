@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Grandstander:wght@400;700&family=Montserrat:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assembleia Nova Era</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Montserrat", sans-serif;
+            text-align: center;
+            overflow-x: hidden;
+            background-image: url("imagem.jpeg");           
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                background-attachment: scroll;
+                background-size: cover;
+                background-position: center;
+            }
+        }
+
+        .tudo {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            z-index: -1;
+        }
+
+        .conteudo {
+            position: relative;
+            z-index: 10;
+            color: white;
+            text-shadow: 2px 2px 5px black;
+            max-width: 750px;
+            margin: 0 auto;
+            margin-top: 120px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .titulo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .titulo-container h1 {
+            font-family: "Grandstander", cursive;
+            font-size: 2.2rem;
+        }
+
+        .titulo-container img {
+            width: 55px;
+        }
+
+        .subtitulos p {
+            font-size: 16px;
+            margin: 4px 0;
+        }
+
+        .subtitulos h2 {
+            font-size: 19px;
+            margin-top: 5px;
+        }
+
+        .botoes-wrapper {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .coluna {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 22px;
+            cursor: pointer;
+            width: 150px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+            transition: 0.2s;
+            font-family: "Montserrat", sans-serif;
+            font-weight: 600;
+        }
+
+        .botao1 {
+            background: #f91a1a;
+            color: black;
+        }
+
+        .botao2 {
+            background: #fa881d;
+            color: black;
+        }
+
+        .botao3 {
+            background: #edf81b;
+            color: black;
+        }
+
+        .botao4 {
+            background: #49b429;
+            color: black;
+        }
+
+        .botao5 {
+            background: #9ce5ff;
+            color: black;
+        }
+
+        .botao6 {
+            background: #2d3ab3;
+            color: black;
+        }
+
+        .botao7 {
+            background: #ae3be8;
+            color: black;
+        }
+
+        .botao8 {
+            background: #c4ddf7;
+            color: black;
+        }
+
+        .botao9 {
+            background: #fad9e4;
+            color: black;
+        }
+
+        .botao10 {
+            background: #fcffd8;
+            color: black;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            filter: brightness(0.9);
+        }
+
+        @media (max-width: 700px) {
+            .titulo-container img {
+                width: 45px;
+            }
+
+            button {
+                width: 70vw;
+            }
+
+            .botoes-wrapper {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="tudo"></div>
+
+    <div class="conteudo">
+
+        <div class="titulo-container">
+            <h1>Assembleia Nova Era N°20</h1>
+        </div>
+
+        <div class="subtitulos">
+            <p>Projeto GASP</p>
+            <h2>Relacionando virtudes com os personagens de Divertidamente</h2>
+        </div>
+
+        <div class="botoes-wrapper">
+            <div class="coluna">
+                <a href="amor.html"><button class="botao1">Amor</button></a>
+                <a href="religiao.html"><button class="botao2">Religião</button></a>
+                <a href="natureza.html"><button class="botao3">Natureza</button></a>
+                <a href="imortalidade.html"><button class="botao4">Imortalidade</button></a>
+                <a href="fidelidade.html"><button class="botao5">Fidelidade</button></a>
+            </div>
+
+            <div class="coluna">
+                <a href="patriotismo.html"><button class="botao6">Patriotismo</button></a>
+                <a href="servico.html"><button class="botao7">Serviço</button></a>
+                <a href="fe.html"><button class="botao8">Fé</button></a>
+                <a href="esperanca.html"><button class="botao9">Esperança</button></a>
+                <a href="caridade.html"><button class="botao10">Caridade</button></a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
